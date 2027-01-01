@@ -1,0 +1,171 @@
+{
+    "total_submissions": 1,
+    "total_marks": 100,
+    "metric_weights": {
+        "correctness": 20,
+        "syntax": 10,
+        "structure": 10,
+        "modularity": 10,
+        "logical_behavior": 10,
+        "complexity": 10,
+        "memory_safety": 10,
+        "readability": 10,
+        "originality": 10
+    },
+    "submissions": {
+        "infinite_loop.c": {
+            "execution": {
+                "compiled": true,
+                "smoke_test_passed": false,
+                "smoke_status": "timeout"
+            },
+            "metrics": {
+                "correctness": {
+                    "score": null,
+                    "status": "SKIPPED_SMOKE_TEST",
+                    "message": "Correctness tests were skipped because the smoke test failed or timed out."
+                },
+                "syntax": {
+                    "metric": "syntax",
+                    "score": 100,
+                    "status": "PASS",
+                    "errors": [],
+                    "warnings": []
+                },
+                "structure": {
+                    "metric": "structure",
+                    "source_file": "/Users/sruthisarikad/Downloads/AUTOGRADER_Week3_Updated/AUTOGRADER/submissions/infinite_loop.c",
+                    "score": 100,
+                    "status": "PASS",
+                    "limits": {
+                        "max_cyclomatic": 8,
+                        "max_function_length": 40
+                    },
+                    "functions": [
+                        {
+                            "name": "main",
+                            "cyclomatic_complexity": 2,
+                            "length": 6,
+                            "nloc": 5,
+                            "findings": []
+                        }
+                    ],
+                    "findings": [],
+                    "cppcheck": {
+                        "available": true,
+                        "diagnostics": [
+                            "Checking /Users/sruthisarikad/Downloads/AUTOGRADER_Week3_Updated/AUTOGRADER/submissions/infinite_loop.c ..."
+                        ],
+                        "return_code": 0,
+                        "status": "COMPLETED"
+                    }
+                },
+                "modularity": {
+                    "metric": "modularity",
+                    "source_file": "/Users/sruthisarikad/Downloads/AUTOGRADER_Week3_Updated/AUTOGRADER/submissions/infinite_loop.c",
+                    "score": 80,
+                    "status": "REVIEW",
+                    "functions": [
+                        "main"
+                    ],
+                    "findings": [
+                        "1 required helper function(s) missing."
+                    ],
+                    "summary": {
+                        "total_functions_detected": 1,
+                        "non_main_functions_detected": 0,
+                        "called_helper_functions": [],
+                        "required_helper_functions": 1
+                    },
+                    "call_graph": {
+                        "main": []
+                    }
+                },
+                "logical_behavior": {
+                    "score": null,
+                    "status": "SKIPPED_SMOKE_TEST",
+                    "message": "Logical tests were skipped because the smoke test failed or timed out."
+                },
+                "complexity": {
+                    "score": null,
+                    "status": "SKIPPED_SMOKE_TEST",
+                    "message": "Complexity measurement was skipped because the smoke test failed or timed out."
+                },
+                "memory_safety": {
+                    "score": null,
+                    "status": "SKIPPED_SMOKE_TEST",
+                    "message": "Memory-safety testing was skipped because the smoke test failed or timed out."
+                },
+                "readability": {
+                    "metric": "readability",
+                    "source_file": "/Users/sruthisarikad/Downloads/AUTOGRADER_Week3_Updated/AUTOGRADER/submissions/infinite_loop.c",
+                    "score": 95,
+                    "status": "PASS",
+                    "findings": [
+                        {
+                            "category": "documentation",
+                            "message": "No source comments detected; comments may help explain non-obvious logic."
+                        }
+                    ],
+                    "details": {
+                        "cppcheck_return_code": 0,
+                        "line_count": 8,
+                        "long_line_count": 0,
+                        "tab_indentation_count": 0,
+                        "terse_identifiers": [],
+                        "optional_tools_used": [
+                            "cppcheck"
+                        ]
+                    },
+                    "tools": [
+                        "cppcheck"
+                    ],
+                    "message": "Heuristic readability estimate. Review findings manually."
+                },
+                "originality": {
+                    "metric": "originality",
+                    "source_file": "/Users/sruthisarikad/Downloads/AUTOGRADER_Week3_Updated/AUTOGRADER/submissions/infinite_loop.c",
+                    "score": 42.86,
+                    "status": "ASSESSED",
+                    "comparisons": [
+                        {
+                            "file": "/Users/sruthisarikad/Downloads/AUTOGRADER_Week3_Updated/AUTOGRADER/submissions/correct.c",
+                            "similarity_percent": 57.14
+                        },
+                        {
+                            "file": "/Users/sruthisarikad/Downloads/AUTOGRADER_Week3_Updated/AUTOGRADER/submissions/wrong_format.c",
+                            "similarity_percent": 57.14
+                        },
+                        {
+                            "file": "/Users/sruthisarikad/Downloads/AUTOGRADER_Week3_Updated/AUTOGRADER/submissions/wrong_output.c",
+                            "similarity_percent": 57.14
+                        },
+                        {
+                            "file": "/Users/sruthisarikad/Downloads/AUTOGRADER_Week3_Updated/AUTOGRADER/submissions/linear_search.c",
+                            "similarity_percent": 19.53
+                        },
+                        {
+                            "file": "/Users/sruthisarikad/Downloads/AUTOGRADER_Week3_Updated/AUTOGRADER/submissions/binary_search.c",
+                            "similarity_percent": 18.87
+                        }
+                    ],
+                    "findings": [],
+                    "highest_similarity_percent": 57.14,
+                    "message": "Token-based dissimilarity estimate only. It is not proof of originality or plagiarism."
+                }
+            },
+            "grade": {
+                "status": "SMOKE_TEST_FAILED",
+                "score": null,
+                "final_marks": null,
+                "available_weight": 50.0,
+                "missing_metrics": [
+                    "correctness",
+                    "logical_behavior",
+                    "complexity",
+                    "memory_safety"
+                ]
+            }
+        }
+    }
+}

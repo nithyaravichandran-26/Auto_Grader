@@ -1,0 +1,28 @@
+======================================================================
+                         AUTO GRADER REPORT
+======================================================================
+Total submissions: 1
+Total marks: 100
+
+----------------------------------------------------------------------
+Submission: infinite_loop.c
+----------------------------------------------------------------------
+Compilation successful: True
+Smoke test passed: False
+
+correctness: N/A | Status: SKIPPED_SMOKE_TEST
+syntax: 100.00/100 | Status: PASS
+structure: 100.00/100 | Status: PASS
+modularity: 80.00/100 | Status: REVIEW
+logical_behavior: N/A | Status: SKIPPED_SMOKE_TEST
+complexity: N/A | Status: SKIPPED_SMOKE_TEST
+memory_safety: N/A | Status: SKIPPED_SMOKE_TEST
+readability: 95.00/100 | Status: PASS
+originality: 42.86/100 | Status: ASSESSED
+
+Grade status: SMOKE_TEST_FAILED
+Grade: NOT AVAILABLE
+
+======================================================================
+                       END OF REPORT
+======================================================================
